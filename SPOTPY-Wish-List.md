@@ -11,7 +11,7 @@ This is a rough road map, which new functionality should find its way sooner or 
 
 # Additional database support
 * NetCDF
-* More robust sql (takes at the moment a very limit amount columns (n < 2000)
+* More robust sql (takes at the moment a very limit amount of columns (n < 2000)
 
 # Further tests on Travis CI
 * For all objective functions
