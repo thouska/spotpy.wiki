@@ -23,6 +23,9 @@ This is a rough road map, which new functionality should find its way sooner or 
 # Documentation
 * Use of notebooks in GitHub for a better visualization of examples and tutorials of the SPOTPY package
 
+# Tracking status of samplers
+* Would be nice to have min and max values of goodness of fit values printed (currently only the maximum is printed, which is not for every objective function the optimum)
+
 # Include coverage on GitHub
 For more transparency of tested code scripts
 
